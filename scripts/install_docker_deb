@@ -9,7 +9,7 @@ echoE() { tput setaf 1 && tput bold && echo "$*" && tput sgr0; }
 echoW() { tput setaf 3 && tput bold && echo "$*" && tput sgr0; }
 
 echoI Preparing to install docker to debian host..
-for p in docker docker.io docker-doc docker-compose podman-docker containerd runc; do sudo pt remove $p; done
+for p in docker docker.io docker-doc docker-compose podman-docker containerd runc; do sudo apt remove $p; done
 
 sudo apt update
 sudo apt install -y ca-certificates curl
